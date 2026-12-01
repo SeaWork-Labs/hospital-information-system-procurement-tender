@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "医院信息系统采购招投标商机"
+display_name_en: "Hospital Information System Procurement Tenders"
+short_description: "搜索医院信息系统采购招中标并标注证据"
+description: "搜索医院信息系统采购公告，区分纯硬件及建筑工程采购并保留依据。"
+default_prompt: "使用 $hospital-information-system-procurement-tender 搜索医院信息系统采购招投标商机，默认合并招标和中标首页并保留原文依据。"
+examples_zh:
+  - "查全国近30天医院信息系统采购的招标和中标公告，先展示第一页。"
+  - "查广东近30天医院信息系统采购招标公告，标明医院使用对象和采购范围的匹配依据。"
+  - "核验我提供的公告，区分医院信息系统采购与纯硬件或建筑工程采购。"
+examples_en:
+  - "Find nationwide hospital information system procurement tenders and awards from the last 30 days, starting with page one."
+  - "Find Guangdong hospital information system procurement tenders with matching evidence."
+  - "Review my notice and distinguish hospital information system procurement from unrelated hardware or construction purchases."
+interface:
+  display_name: "医院信息系统采购招投标商机"
+  short_description: "搜索医院信息系统采购招中标并标注证据"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $hospital-information-system-procurement-tender 搜索医院信息系统采购招投标商机，默认合并招标和中标首页并保留原文依据。"
